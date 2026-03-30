@@ -1,0 +1,35 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- ADK generated files ---
+.adk/
+**/.adk/
+
+# --- Environment variables ---
+.env
+*.env
+
+# --- VS Code ---
+.vscode/
+*.code-workspace
+
+# --- Windows ---
+Thumbs.db
+Desktop.ini
+
+# --- Logs ---
+*.log
+
+# --- Build / cache ---
+.cache/
+dist/
+build/
